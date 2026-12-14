@@ -1,3 +1,3 @@
 # Branch Produksi
 
-Branch bobby berisi kode yang stabil dan siap diluncurkan ke lingkungan produksi.
+Branch sri menyimpan kode yang stabil dan siap dirilis ke lingkungan produksi.
