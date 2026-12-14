@@ -1,3 +1,3 @@
 # Branch Produksi
 
-Branch ini menjadi tempat kode yang stabil dan siap digunakan di lingkungan produksi.
+Branch bobby menyimpan kode stabil untuk rilis di lingkungan produksi.
