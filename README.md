@@ -1,3 +1,3 @@
 # Branch Produksi
 
-Branch sri menjadi tempat kode stabil yang siap digunakan di lingkungan produksi.
+Branch sri menyimpan kode yang stabil dan siap dirilis ke lingkungan produksi.
